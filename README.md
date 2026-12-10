@@ -1,1 +1,1 @@
-# Master-s-Thesis
+# Masters-Thesis
